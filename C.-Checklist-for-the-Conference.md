@@ -2,3 +2,5 @@
 - [ ] Theme
 - [ ] Website
 - [ ] Sponsors
+- [ ] Ticket Prices
+- [ ] Program
