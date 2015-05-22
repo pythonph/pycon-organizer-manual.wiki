@@ -1,4 +1,4 @@
-* Venue
-* Theme
-* Website
-* Sponsors
+- [ ] Venue
+- [ ] Theme
+- [ ] Website
+- [ ] Sponsors
