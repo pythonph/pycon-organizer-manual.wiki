@@ -4,4 +4,4 @@ A: Try to get in touch with your committee head. He/she may be busy but will ver
 * [Website tasks](https://github.com/pythonph/pycon-2015/issues)
 
 ### Q: "I'm a committee head, what are my responsibilities?"
-A: You may also refer to [Committees and Responsibilities](https://github.com/pythonph/pycon-organizer-manual/wiki/D.-Committees-and-Responsibilities) and [D.1-Committee-Heads](https://github.com/pythonph/pycon-organizer-manual/wiki/D.1-Committee-Heads) section for some ideas.
+A: You may also refer to [D. Committees and Responsibilities](https://github.com/pythonph/pycon-organizer-manual/wiki/D.-Committees-and-Responsibilities) and [D.1-Committee-Heads](https://github.com/pythonph/pycon-organizer-manual/wiki/D.1-Committee-Heads) section for some ideas.
