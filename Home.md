@@ -1,1 +1,1 @@
-Welcome to the pycon-organizer-manual wiki!
+Welcome to the PyCon Organizer Manual wiki!
