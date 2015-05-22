@@ -1,6 +1,6 @@
 Thanks for your interest in becoming a volunteer for PyConPH! The spirit of volunteerism is what makes the Python community and tech events like PyCon distinctly inspiring. We need all the help we can get :)
 
-You may refer to the [Commitees and Responsibilities](https://github.com/pythonph/pycon-organizer-manual/wiki/D.-Committees-and-Responsibilities) section to have an idea of the responsibilities assigned for each committee.
+You may refer to the [Committees and Responsibilities](https://github.com/pythonph/pycon-organizer-manual/wiki/D.-Committees-and-Responsibilities) section to have an idea of the responsibilities assigned for each committee.
 
 Once you've decided which committee you'd like to be part of, please fill-out the volunteer form and we'll get in touch with you as soon as we can. Note that volunteer slots per committee are limited so we might put you on wait-list if the volunteer limit for the committee you signed up for has already been reached. 
 
