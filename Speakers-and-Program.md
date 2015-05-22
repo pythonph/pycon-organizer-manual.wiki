@@ -1,3 +1,3 @@
-* Keynote Speakers
+### Keynote Speakers
 
-* Workshop Speakers
+### Workshop Speakers
