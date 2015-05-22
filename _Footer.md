@@ -1,1 +1,1 @@
-Join our e-hangouts on slack! http://slack.python.ph
+Have more questions about Python and PyCon? Join our e-hangouts on slack! http://slack.python.ph
