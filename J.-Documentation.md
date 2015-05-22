@@ -1,1 +1,1 @@
-We need to find a photographer and a videographer so we could have the conference talks recorded. 
+We need to find a photographer to take pictures during the conference and a videographer so we could have the conference talks recorded. 
