@@ -1,1 +1,0 @@
-http://slack.python.ph
