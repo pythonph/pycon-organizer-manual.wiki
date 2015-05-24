@@ -1,1 +1,1 @@
-Test
+The environment for PyCon should be suitable for learning. It should also be a welcoming environment for anyone who wants to learn Python regardless of expertise.
