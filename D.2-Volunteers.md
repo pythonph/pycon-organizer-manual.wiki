@@ -1,4 +1,4 @@
-Thanks for your interest in becoming a volunteer for PyConPH! The spirit of volunteerism is what makes the Python community and tech events like PyCon distinctly inspiring. We need all the help we can get.
+Thanks for your interest in becoming a volunteer for PyConPH! We can't stress enough that the spirit of volunteerism is what makes the Python community and tech events like PyCon distinctly inspiring. We need all the help we can get.
 
 You may refer to the [Committees and Responsibilities](https://github.com/pythonph/pycon-organizer-manual/wiki/D.-Committees-and-Responsibilities) section to have an idea of the responsibilities assigned for each committee.
 
