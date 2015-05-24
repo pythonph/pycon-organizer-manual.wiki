@@ -1,7 +1,7 @@
 ### Reporting to PSF
 We need to report to the Python Software Foundation, send copies of conference pictures to them and demographic report after the conference
 
-Sample stats for the demographic report:
+Sample:
 
 **PyCon 2014**
 - Students 13.15%
@@ -17,3 +17,7 @@ Sample stats for the demographic report:
 - Volunteers 11.36 %
 
 We had a turnout of roughly 240 attendees for both conferences.
+
+Here are also some fun pictures from last year:
+Day 1: https://plus.google.com/photos/+MarkSteveSamson/albums/6004595439933920113
+Day 2: https://plus.google.com/photos/+MarkSteveSamson/albums/6004595970563723521
