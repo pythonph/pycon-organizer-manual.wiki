@@ -1,1 +1,1 @@
-Test
+This task is one of the most challenging tasks in organizing PyCon. It involves venue sourcing, selection, and preparation; arrangement of catering for snacks, meals, and drinks; hospitality, reception, and concierge services.
