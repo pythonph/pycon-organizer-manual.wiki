@@ -21,3 +21,6 @@ We had a turnout of roughly 240 attendees for both conferences.
 Here are also some fun pictures from last year:
 - Day 1: https://plus.google.com/photos/+MarkSteveSamson/albums/6004595439933920113
 - Day 2: https://plus.google.com/photos/+MarkSteveSamson/albums/6004595970563723521
+
+### Send a survey to the audience via email
+
