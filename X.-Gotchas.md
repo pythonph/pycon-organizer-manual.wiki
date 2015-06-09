@@ -16,3 +16,10 @@ Solution: Have all of the audience agree to the Code of Conduct
 Solution: Have the stage-hand committee monitor the audience during the event and approach appropriately.
 Solution: For the lightning talk presenters, remind them about the conduct and summarize to them what is acceptable and what is not.
 Solution: Have the stage-hand turn off the mic in case COC is broken. Feign technical difficulties.
+
+# No blog post for PyCon 2014
+
+Situation: The entire volunteers at PyCon 2014 was exhausted. No one had the strength to make a post.
+
+Solution: Make the blog during the event.
+Solution: Assign someone to blog.
