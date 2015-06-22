@@ -17,3 +17,6 @@ This is to remove expectations that we will shoulder the speakers' traveling exp
 2. Ask in the approval letter if the foreign speaker needs help for the visa.
 
 # Emcees
+Here's a checklist of tasks for PyCon emcees:
+[ ] Mention sponsors during breaks, welcome and closing remarks, and set-up phase
+[ ] Mention Corporate Ticket buyers and recorgnize the presence of company representatives at PyCon. If possible, ask them to stand so we could give them a round of applause.
