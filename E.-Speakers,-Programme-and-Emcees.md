@@ -23,7 +23,7 @@ This is to remove expectations that we will shoulder the speakers' traveling exp
 
 Here's a checklist of tasks/pointers for PyCon emcees:
 - [ ] Introduce speakers before their talk
-- [ ] Mention sponsors during breaks, welcome and closing remarks, and set-up phase
+- [ ] Mention Sponsors during breaks, welcome and closing remarks, and set-up phase
 - [ ] Mention Corporate Ticket buyers and recognize the presence of company representatives at PyCon. If possible, ask them to stand so we could give them a round of applause.
 - [ ] Speak in English so we can make our foreign guests feel welcome.
 - [ ] Follow the [Code of Conduct](http://ph.pycon.org/coc.html)
