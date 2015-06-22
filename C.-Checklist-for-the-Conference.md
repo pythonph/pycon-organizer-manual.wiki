@@ -5,3 +5,4 @@
 - [ ] Speakers
 - [ ] Ticket Prices
 - [ ] Program
+- [ ] Emcees
