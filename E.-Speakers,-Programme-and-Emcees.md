@@ -1,4 +1,6 @@
 # Speakers
+***
+
 It's our priority to make sure we maintain the quality of talks and speakers for PyCon. Talks and workshop must always be related to Python. 
 
 The call for speaker page should contain this line:
@@ -18,5 +20,5 @@ This is to remove expectations that we will shoulder the speakers' traveling exp
 
 # Emcees
 Here's a checklist of tasks for PyCon emcees:
-[ ] Mention sponsors during breaks, welcome and closing remarks, and set-up phase
-[ ] Mention Corporate Ticket buyers and recorgnize the presence of company representatives at PyCon. If possible, ask them to stand so we could give them a round of applause.
+- [ ] Mention sponsors during breaks, welcome and closing remarks, and set-up phase
+- [ ] Mention Corporate Ticket buyers and recorgnize the presence of company representatives at PyCon. If possible, ask them to stand so we could give them a round of applause.
