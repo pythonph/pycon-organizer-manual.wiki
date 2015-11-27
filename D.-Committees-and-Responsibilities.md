@@ -37,3 +37,8 @@
 * responsible for coming up with a theme.
 * responsible for making a schedule.
 * responsible for calling, choosing, and preparing for speakers.
+
+### 7. Documentation Team
+* responsible for writing a blog post on PyCon.
+* responsible for updating website once the images and videos are available
+* responsible for monitoring social media.
