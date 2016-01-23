@@ -42,4 +42,3 @@
 ### 7. Documentation Team
 * responsible for writing a blog post on PyCon.
 * responsible for updating website once the images and videos are available
-* responsible for monitoring social media.
