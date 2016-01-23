@@ -4,6 +4,7 @@
 * responsible for tarpauline and banner designs
 * responsible for brochure
 * responsible for speakers, volunteer, and participants IDs
+* responsible for preparing swags
 
 ### 2. Logistics team
 * responsible for conference food, volunteer dinner, and footwork
