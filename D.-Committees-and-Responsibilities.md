@@ -40,5 +40,6 @@
 * responsible for calling, choosing, and preparing for speakers.
 
 ### 7. Documentation Team
+* finding a videographer/photographer for PyCon
 * responsible for writing a blog post on PyCon.
 * responsible for updating website once the images and videos are available
