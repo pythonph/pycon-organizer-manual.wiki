@@ -1,7 +1,7 @@
 ### 1. Design and Website
 * responsible for building the PyCon website
 * responsible for web and print advertisements
-* responsible for tarpauline and banner designs
+* responsible for tarpaulin and banner designs
 * responsible for brochure
 * responsible for speakers, volunteer, and participants IDs
 * responsible for preparing swags
