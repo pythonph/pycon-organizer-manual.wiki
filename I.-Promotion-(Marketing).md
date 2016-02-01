@@ -10,11 +10,11 @@ This is required for public schools to participate in PyCon. It'll take two week
 
 Bring two copies of the following:
 
-* Invitation Letter
-- Objective
-- Venue
-- Ticket cost
-** Contact details
+* Invitation Letter. Must contain the following:
+1. Objective
+1. Venue
+1. Ticket cost
+1. Contact details
 * Speakers Profile
 * Talks
 * Program Schedule
