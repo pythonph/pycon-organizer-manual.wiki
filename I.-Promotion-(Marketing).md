@@ -16,6 +16,7 @@ Bring two copies of the following:
 * Ticket cost
 * Contact details
 
+
 2. Speakers Profile
 3. Talks
 4. Program Schedule
