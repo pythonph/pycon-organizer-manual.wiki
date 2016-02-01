@@ -12,9 +12,10 @@ Bring two copies of the following:
 
 * Invitation Letter. Must contain the following:
 1. Objective
-1. Venue
-1. Ticket cost
-1. Contact details
+2. Venue
+3. Ticket cost
+4. Contact details
+
 * Speakers Profile
 * Talks
 * Program Schedule
