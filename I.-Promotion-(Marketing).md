@@ -10,16 +10,15 @@ This is required for public schools to participate in PyCon. It'll take two week
 
 Bring two copies of the following:
 
+1. Speakers Profile
+1. Talks
+1. Program Schedule
+1. SEC Registration / Certificate of Incorporation
 1. Invitation Letter. Must contain the following:
+
 * Objective
 * Venue
 * Ticket cost
 * Contact details
-
-
-2. Speakers Profile
-3. Talks
-4. Program Schedule
-5. SEC Registration / Certificate of Incorporation
 
 At CHED Central, look for the Records Room. You can tell the front desk that you want CHED to endorse a conference.
