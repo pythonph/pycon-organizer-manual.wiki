@@ -10,17 +10,15 @@
 * responsible for the design of speakers, volunteer, and participants IDs
 * responsible for preparing swags design
 
-### 3. Logistics team
+### 3. Program Committee
+* responsible for coming up with a theme.
+* responsible for making a schedule.
+* responsible for calling, choosing, and preparing for speakers.
+
+### 4. Logistics team
 * responsible for conference venue, food and equipment
 * responsible for the online conference platform
 * tasks also include all the footwork and communication needed to get things in order for our conference venue, food and equipment
-
-### 4. Stage-hand team
-* responsible for helping speakers with technical setup, provide water bottles and other needs
-* responsible for extra projector, microphone, tables, laptop, etc.
-* should be on standby in case something goes wrong on-stage.
-* should see to the needs of the audience.
-* responsible for ensuring that our [Code of Conduct](https://github.com/pythonph/pyconph-coc/blob/main/README.md) is enforced throughout the conference for speakers.
 
 ### 5. Marketing and Sponsorship
 * responsible for looking for sponsors and coordinating with them to see to it that their needs are met based on the appropriate sponsorship package benefits
@@ -30,7 +28,14 @@
 * responsible for writing a report on PyCon PH, to be used for blogs and future references
 * responsible for mailchimp (email marketing and announcements)
 
-### 6. Guest Relations
+### 6. Stage-hand team
+* responsible for helping speakers with technical setup, provide water bottles and other needs
+* responsible for extra projector, microphone, tables, laptop, etc.
+* should be on standby in case something goes wrong on-stage.
+* should see to the needs of the audience.
+* responsible for ensuring that our [Code of Conduct](https://github.com/pythonph/pyconph-coc/blob/main/README.md) is enforced throughout the conference for speakers.
+
+### 7. Guest Relations
 * responsible for guiding guests and answer random queries
 * responsible for the Help Desk, Usher and Crowd Control
 * responsible for gathering feedback (during pycon and after pycon).
@@ -41,11 +46,6 @@
 * escort foreign speakers/guests to their hotel
 * immigration letters
 * responsible for ensuring that our [Code of Conduct](https://github.com/pythonph/pyconph-coc/blob/main/README.md) is enforced throughout the conference for speakers for participants
-
-### 7. Program Committee
-* responsible for coming up with a theme.
-* responsible for making a schedule.
-* responsible for calling, choosing, and preparing for speakers.
 
 ### 8. Documentation Team
 * responsible for finding a videographer/photographer for PyCon PH
