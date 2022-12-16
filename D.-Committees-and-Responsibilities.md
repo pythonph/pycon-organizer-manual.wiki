@@ -30,11 +30,12 @@
 * responsible for mailchimp (email marketing and announcements)
 
 ### 6. Guest Relations
+* responsible for guiding guests and answer random queries
+* responsible for the Help Desk, Usher and Crowd Control
 * responsible for gathering feedback (during pycon and after pycon).
 * responsible for informing participants of [Code of Conduct](https://github.com/pythonph/pyconph-coc/blob/main/README.md) prior to conference.
 * Filipino hospitality for our foreign speakers
 * Accommodation for foreign speakers/guests
-* Merienda
 * Meeting foreign speakers/guests at the airport
 * escort foreign speakers/guests to their hotel
 * immigration letters
