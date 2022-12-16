@@ -2,12 +2,12 @@
 * responsible for setting High-level Priorities
 * Oversees the Committee Heads and Removes Blockers
 
-### 2. Design and Website
+### 2. Website and Design
 * responsible for building the PyCon website
 * responsible for web and print advertisements
 * responsible for tarpaulin and banner designs
 * responsible for brochure
-* responsible for speakers, volunteer, and participants IDs
+* responsible for the design of speakers, volunteer, and participants IDs
 * responsible for preparing swags design
 
 ### 3. Logistics team
