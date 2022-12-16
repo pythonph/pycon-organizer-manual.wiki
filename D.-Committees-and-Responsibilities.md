@@ -1,6 +1,9 @@
 ### 1. Chair
+* the chair is the main person in charge
+* responsible for setting the budget, monitoring expenses and general oversight of all other committees 
+* he/she works together with the PythonPH Board of Trustees for decision-making and to sort-out stuff behind the scenes 
 * responsible for setting High-level Priorities
-* Oversees the Committee Heads and Removes Blockers
+* oversees the Committee Heads and Removes Blockers
 
 ### 2. Website and Design
 * responsible for building the PyCon website
