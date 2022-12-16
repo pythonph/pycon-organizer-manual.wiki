@@ -16,7 +16,7 @@
 * responsible for extra projector, microphone, tables, laptop, etc.
 * should be on standby in case something goes wrong on-stage.
 * should see to the needs of the audience.
-* responsible for ensuring that our [Code of Conduct](http://pycon.python.ph/coc.html) is enforced throughout the conference for speakers.
+* responsible for ensuring that our [Code of Conduct](https://github.com/pythonph/pyconph-coc/blob/main/README.md) is enforced throughout the conference for speakers.
 
 ### 4. Fundraising
 * responsible for looking for sponsors and coordinating with them to see to it that their needs are met based on the appropriate sponsorship package benefits
@@ -36,7 +36,7 @@
 * Meeting foreign speakers/guests at the airport
 * escort foreign speakers/guests to their hotel
 * immigration letters
-* responsible for ensuring that our [Code of Conduct](http://pycon.python.ph/coc.html) is enforced throughout the conference for speakers for attendees
+* responsible for ensuring that our [Code of Conduct](https://github.com/pythonph/pyconph-coc/blob/main/README.md) is enforced throughout the conference for speakers for participants
 
 ### 6. Program Committee
 * responsible for coming up with a theme.
@@ -44,6 +44,6 @@
 * responsible for calling, choosing, and preparing for speakers.
 
 ### 7. Documentation Team
-* responsible for finding a videographer/photographer for PyCon
-* responsible for writing a blog post on PyCon.
+* responsible for finding a videographer/photographer for PyCon PH
+* responsible for writing a blog post on PyCon PH.
 * responsible for updating website once the images and videos are available
