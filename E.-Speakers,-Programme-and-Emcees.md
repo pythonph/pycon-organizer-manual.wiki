@@ -26,5 +26,5 @@ Here's a checklist of tasks/pointers for PyCon emcees:
 - [ ] Mention Sponsors during breaks, welcome and closing remarks, and set-up phase
 - [ ] Mention Corporate Ticket buyers and recognize the presence of company representatives at PyCon. If possible, ask them to stand so we could give them a round of applause.
 - [ ] Speak in English so we can make our foreign guests feel welcome.
-- [ ] Follow the [Code of Conduct](http://ph.pycon.org/coc.html)
+- [ ] Follow the [Code of Conduct](https://github.com/pythonph/pyconph-coc/blob/main/README.md)
 - [ ] As closing, wish the attendees a safe trip home and we'll see them tomorrow (if day 1) or we'll see them again next year.
