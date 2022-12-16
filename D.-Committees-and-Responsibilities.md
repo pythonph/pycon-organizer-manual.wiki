@@ -24,6 +24,7 @@
 
 ### 5. Marketing and Sponsorship
 * responsible for looking for sponsors and coordinating with them to see to it that their needs are met based on the appropriate sponsorship package benefits
+* responsible for providing deliverables to sponsors before, during and after the event
 * responsible for going to events and advertising PyCon PH.
 * responsible for social media exposure (facebook, twitter, instagram, linkedin etc).
 * responsible for writing a report on PyCon PH, to be used for blogs and future references
