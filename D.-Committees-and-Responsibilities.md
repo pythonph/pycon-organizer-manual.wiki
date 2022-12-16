@@ -28,6 +28,11 @@
 * responsible for writing a report on PyCon PH, to be used for blogs and future references
 * responsible for mailchimp (email marketing and announcements)
 
+### 6. Ticketing and Receipts
+* responsible for setting up ticketing page
+* responsible for recording Ticket Sales and Preparing Official Receipts
+* responsible for distributing Financial Aid
+
 ### 6. Stage-hand team
 * responsible for helping speakers with technical setup, provide water bottles and other needs
 * responsible for extra projector, microphone, tables, laptop, etc.
