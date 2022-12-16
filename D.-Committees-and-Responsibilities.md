@@ -9,30 +9,34 @@
 ### 2. Logistics team
 * responsible for conference food, volunteer dinner, and footwork
 * tasks also include all the footwork and communication needed to get things in order for our conference venue and food
+* responsible for the online conference platform
 
 ### 3. Stage-hand team
 * responsible for video coverage.
 * responsible for extra projector, microphone, tables, laptop, etc.
 * should be on standby in case something goes wrong on-stage.
 * should see to the needs of the audience.
-* responsible for ensuring that our [Code of Conduct](http://pycon.python.ph/coc.html) is enforced throughout the conference.
+* responsible for ensuring that our [Code of Conduct](http://pycon.python.ph/coc.html) is enforced throughout the conference for speakers.
 
 ### 4. Fundraising
 * responsible for looking for sponsors and coordinating with them to see to it that their needs are met based on the appropriate sponsorship package benefits
 
-### 5. Marketing and Community Relations (Outreach)
-* responsible for going to events and advertising PyCon 2015.
+### 5. Marketing and Sponsorship
+* responsible for going to events and advertising PyCon PH.
 * responsible for social media exposure (facebook, twitter, etc).
-* responsible for writing a report on PyCon 2015, to be used for blogs and future references
-* responsible for gathering feedback (during pycon and after pycon).
+* responsible for writing a report on PyCon PH, to be used for blogs and future references
 * responsible for mailchimp (email marketing and announcements)
-* responsible for informing participants of [Code of Conduct](http://pycon.python.ph/coc.html) prior to conference.
+
+### 6. Guest Relations
+* responsible for gathering feedback (during pycon and after pycon).
+* responsible for informing participants of [Code of Conduct](https://github.com/pythonph/pyconph-coc/blob/main/README.md) prior to conference.
 * Filipino hospitality for our foreign speakers
-* Accomodation for foreign speakers/guests
+* Accommodation for foreign speakers/guests
 * Merienda
 * Meeting foreign speakers/guests at the airport
 * escort foreign speakers/guests to their hotel
 * immigration letters
+* responsible for ensuring that our [Code of Conduct](http://pycon.python.ph/coc.html) is enforced throughout the conference for speakers for attendees
 
 ### 6. Program Committee
 * responsible for coming up with a theme.
@@ -40,6 +44,6 @@
 * responsible for calling, choosing, and preparing for speakers.
 
 ### 7. Documentation Team
-* finding a videographer/photographer for PyCon
+* responsible for finding a videographer/photographer for PyCon
 * responsible for writing a blog post on PyCon.
 * responsible for updating website once the images and videos are available
