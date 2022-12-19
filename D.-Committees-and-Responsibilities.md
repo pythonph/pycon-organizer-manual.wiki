@@ -63,7 +63,7 @@
 ### 9. Documentation
 * responsible for finding a videographer/photographer for PyCon PH
 * responsible for writing a blog post on PyCon PH.
-* responsible for updating website once the images and videos are available
+* responsible for updating the PyCon website and youtube playlist once the videos are available
 
 ### 11. Registration
 * responsible for manning the onsite registration booth
