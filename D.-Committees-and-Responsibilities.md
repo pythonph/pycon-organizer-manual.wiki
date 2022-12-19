@@ -23,12 +23,15 @@
 * tasks also include all the footwork and communication needed to get things in order for our conference venue, food and equipment
 
 ### 5. Marketing and Sponsorship
+#### 5.1 Marketing
+* responsible for advertising PyCon PH
+* responsible for social media exposure (facebook, twitter, instagram, linkedin etc).
+* responsible for mailchimp (email marketing and announcements)
+* responsible for writing a report on PyCon PH, to be used for blogs and future references
+
+#### 5.2 Marketing
 * responsible for looking for sponsors and coordinating with them to see to it that their needs are met based on the appropriate sponsorship package benefits
 * responsible for providing deliverables to sponsors before, during and after the event
-* responsible for going to events and advertising PyCon PH.
-* responsible for social media exposure (facebook, twitter, instagram, linkedin etc).
-* responsible for writing a report on PyCon PH, to be used for blogs and future references
-* responsible for mailchimp (email marketing and announcements)
 
 ### 6. Ticketing and Receipts
 * responsible for setting up ticketing page
