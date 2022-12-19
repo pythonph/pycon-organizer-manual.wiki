@@ -54,15 +54,15 @@
 * immigration letters
 * responsible for ensuring that our [Code of Conduct](https://github.com/pythonph/pyconph-coc/blob/main/README.md) is enforced throughout the conference for speakers for participants
 
-### 8. Documentation
+### 9. Documentation
 * responsible for finding a videographer/photographer for PyCon PH
 * responsible for writing a blog post on PyCon PH.
 * responsible for updating website once the images and videos are available
 
-### 9. Registration
+### 11. Registration
 * responsible for manning the onsite registration booth
 
-### 10. Emcees
+### 12. Emcees
 * responsible for introducing Speakers
 * responsible for announcing Sponsors and Partners
 * responsible for Facilitating Games and Raffle during down time
