@@ -39,7 +39,7 @@
 * responsible for helping speakers with technical setup, provide water bottles and other needs
 * responsible for extra projector, microphone, tables, laptop, etc.
 * should be on standby in case something goes wrong on-stage.
-* should see to the needs of the audience.
+* should see to the needs of the speakers and audience.
 * responsible for ensuring that our [Code of Conduct](https://github.com/pythonph/pyconph-coc/blob/main/README.md) is enforced throughout the conference for speakers.
 
 ### 8. Guest Relations
