@@ -5,7 +5,10 @@
 * oversees the Committee Heads and Removes Blockers
 
 ### 2. Website and Design
+#### 2.1 Website
 * responsible for building the PyCon website
+* responsible for updating and maintaining the PyCon website
+#### 2.2 Design
 * responsible for web and print advertisements
 * responsible for tarpaulin and banner designs
 * responsible for brochure
