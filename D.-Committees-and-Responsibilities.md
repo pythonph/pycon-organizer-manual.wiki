@@ -58,7 +58,7 @@
 * Meeting foreign speakers/guests at the airport
 * escort foreign speakers/guests to their hotel
 * immigration letters
-* responsible for ensuring that our [Code of Conduct](https://github.com/pythonph/pyconph-coc/blob/main/README.md) is enforced throughout the conference for speakers for participants
+* responsible for ensuring that our [Code of Conduct](https://github.com/pythonph/pyconph-coc/blob/main/README.md) is enforced throughout the conference for participants
 
 ### 9. Documentation
 * responsible for finding a videographer/photographer for PyCon PH
