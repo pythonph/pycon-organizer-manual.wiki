@@ -29,7 +29,7 @@
 * responsible for mailchimp (email marketing and announcements)
 * responsible for writing a report on PyCon PH, to be used for blogs and future references
 
-#### 5.2 Marketing
+#### 5.2 Sponsorship
 * responsible for looking for sponsors and coordinating with them to see to it that their needs are met based on the appropriate sponsorship package benefits
 * responsible for providing deliverables to sponsors before, during and after the event
 
