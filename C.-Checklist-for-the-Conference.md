@@ -1,5 +1,4 @@
 - [ ] Venue
-- [ ] Food and Drinks
 - [ ] Theme
 - [ ] Website
 - [ ] Sponsors
@@ -8,3 +7,4 @@
 - [ ] Ticket Prices
 - [ ] Program
 - [ ] Emcees
+- [ ] Food and Drinks
