@@ -1,8 +1,10 @@
 - [ ] Venue
+- [ ] Food and Drinks
 - [ ] Theme
 - [ ] Website
 - [ ] Sponsors
 - [ ] Speakers
+- [ ] Volunteers - PyCon Chair, Committees and Committee Heads
 - [ ] Ticket Prices
 - [ ] Program
 - [ ] Emcees
