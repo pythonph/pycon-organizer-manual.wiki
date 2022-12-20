@@ -60,7 +60,7 @@
 * responsible for ensuring that our [Code of Conduct](https://github.com/pythonph/pyconph-coc/blob/main/README.md) is enforced throughout the conference for participants
 
 ### 9. Documentation
-* responsible for finding a videographer/photographer for PyCon PH
+* responsible for finding a videographer and photographer for PyCon PH
 * responsible for writing a blog post on PyCon PH.
 * responsible for updating the PyCon website and youtube playlist once the videos are available
 * responsible for writing a report on PyCon PH, to be used for blogs and future references
