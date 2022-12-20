@@ -30,7 +30,6 @@
 * responsible for advertising PyCon PH
 * responsible for social media exposure (facebook, twitter, instagram, linkedin etc).
 * responsible for mailchimp (email marketing and announcements)
-* responsible for writing a report on PyCon PH, to be used for blogs and future references
 
 #### 5.2 Sponsorship
 * responsible for looking for sponsors and coordinating with them to see to it that their needs are met based on the appropriate sponsorship package benefits
@@ -64,6 +63,7 @@
 * responsible for finding a videographer/photographer for PyCon PH
 * responsible for writing a blog post on PyCon PH.
 * responsible for updating the PyCon website and youtube playlist once the videos are available
+* responsible for writing a report on PyCon PH, to be used for blogs and future references
 
 ### 11. Registration
 * responsible for manning the onsite registration booth
