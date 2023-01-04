@@ -76,5 +76,5 @@
 * responsible for Facilitating Games and Raffle during down time
 
 ### 13. Swags
-* responsible for sourcing Swag Items
+* responsible for sourcing Swag Items (swag bag and swag bag inserts)
 * responsible for distributing Swag Items
