@@ -33,7 +33,7 @@
 
 #### 5.2 Sponsorship
 * responsible for looking for sponsors and coordinating with them to see to it that their needs are met based on the appropriate sponsorship package benefits
-* responsible for providing deliverables to sponsors before, during and after the event
+* responsible for providing deliverables to sponsors before, during and after the event - e.g. marketing collaterals such as tarpaulin/banners, etc.
 
 ### 6. Ticketing and Receipts
 * responsible for setting up ticketing page
