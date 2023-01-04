@@ -75,6 +75,6 @@
 * responsible for announcing Sponsors and Partners
 * responsible for Facilitating Games and Raffle during down time
 
-### 11. Swags
+### 13. Swags
 * responsible for sourcing Swag Items
 * responsible for distributing Swag Items
