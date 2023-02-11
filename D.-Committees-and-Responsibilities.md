@@ -69,6 +69,7 @@
 
 ### 11. Registration
 * responsible for manning the onsite registration booth
+* responsible for distributing certificates to attendees after the conference
 
 ### 12. Emcees
 * responsible for introducing Speakers
