@@ -61,7 +61,7 @@
 
 ### 9. Documentation
 * responsible for finding a videographer and photographer for PyCon PH
-* responsible for writing a blog post on PyCon PH
+* responsible for writing a promotional blog post on PyCon PH
 * responsible for the Play-by-play Social Media Posts during the event (Twitter, IG, FB)
 * responsible for finding and coordinating with a video editor
 * responsible for updating the PyCon website and youtube playlist once the videos are available
