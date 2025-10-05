@@ -79,3 +79,15 @@
 ### 13. Swags
 * responsible for sourcing Swag Items (swag bag and swag bag inserts)
 * responsible for distributing Swag Items
+
+### 14. Security and Code of Conduct (GR Subgroup)
+* responsible for ensuring safety and security protocols are in place during the event
+* responsible for monitoring and enforcing the Code of Conduct (CoC) throughout the event
+* responsible for handling incidents and concerns discreetly and fairly
+* responsible for coordinating with event leads on crowd management and emergency procedure
+
+### 15. Concierge and Culture Ambassadors (GR Subgroup)
+* responsible for welcoming and assisting speakers upon arrival
+* responsible for guiding speakers with directions, schedules, and general event information
+* responsible for representing the organization’s values and culture in all interactions
+* responsible for providing assistance, local recommendations, and enhancing cultural  experiences for speakers and partners visiting the region
